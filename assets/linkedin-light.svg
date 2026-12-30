@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 60" width="170" height="60" role="img" aria-labelledby="t d">
+<title id="t">LinkedIn</title><desc id="d">LinkedIn: https://www.linkedin.com/in/stevemathaimathew</desc>
+<style>svg{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.draw{stroke-dasharray:1 1;animation-name:draw;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.fade{animation:fade .6s both}
+.flick{animation:flick .7s linear both}
+@keyframes flick{0%,35%,60%,100%{opacity:1}28%,52%{opacity:.25}}
+.sign{animation:blink 26s linear 6s infinite}
+@keyframes draw{0%{stroke-dashoffset:1;opacity:0}2%{opacity:1}100%{stroke-dashoffset:0;opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,95.5%,97.5%,100%{opacity:1}96%,96.8%{opacity:.18}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+<g class="sign"><g><path d="M30 8H140Q162 8 162 30V30Q162 52 140 52H30Q8 52 8 30V30Q8 8 30 8Z" class="draw" style="animation-delay:0.25s;animation-duration:1s" pathLength="1" stroke="#c2185b" stroke-width="2.5"/><path d="M0 0V8H4.3" transform="translate(43.14 22) scale(2.125)" class="draw" style="animation-delay:0.75s;animation-duration:0.8s" pathLength="1" stroke="#0b7477" stroke-width="0.96"/><path d="M.5 3V8M.5.800V1" transform="translate(55.89 22) scale(2.125)" class="draw" style="animation-delay:0.79s;animation-duration:0.8s" pathLength="1" stroke="#0b7477" stroke-width="0.96"/><path d="M0 3V8M0 4.600C1 2.500 4.200 2.400 4.200 5V8" transform="translate(61.63 22) scale(2.125)" class="draw" style="animation-delay:0.82s;animation-duration:0.8s" pathLength="1" stroke="#0b7477" stroke-width="0.96"/><path d="M0 0V8M3.700 3L0 6M1.500 5L4 8" transform="translate(74.16 22) scale(2.125)" class="draw" style="animation-delay:0.86s;animation-duration:0.8s" pathLength="1" stroke="#0b7477" stroke-width="0.96"/><path d="M0 5.4H4.4C4.4 2.200 0 2.200 0 5.500C0 8.300 3 8.600 4.200 7.200" transform="translate(86.28 22) scale(2.125)" class="draw" style="animation-delay:0.89s;animation-duration:0.8s" pathLength="1" stroke="#0b7477" stroke-width="0.96"/><path d="M4.4 0V8M4.4 4.4C3.2 2.5 0 2.6 0 5.5S3.200 8.500 4.400 6.600" transform="translate(99.24 22) scale(2.125)" class="draw" style="animation-delay:0.93s;animation-duration:0.8s" pathLength="1" stroke="#0b7477" stroke-width="0.96"/><path d="M.5 0V8" transform="translate(112.2 22) scale(2.125)" class="draw" style="animation-delay:0.96s;animation-duration:0.8s" pathLength="1" stroke="#0b7477" stroke-width="0.96"/><path d="M0 3V8M0 4.600C1 2.500 4.200 2.400 4.200 5V8" transform="translate(117.94 22) scale(2.125)" class="draw" style="animation-delay:1s;animation-duration:0.8s" pathLength="1" stroke="#0b7477" stroke-width="0.96"/></g></g>
+</svg>
